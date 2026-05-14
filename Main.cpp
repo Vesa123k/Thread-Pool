@@ -12,7 +12,7 @@
 
 //
 
-// Copy right Vesa123k
+// Copyright (c) 2026 Vesa123k
 
 //
 
