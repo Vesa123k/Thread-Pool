@@ -10,6 +10,12 @@
 #include <chrono>
 #include <functional>
 
+//
+
+// Copy right Vesa123k
+
+//
+
 // Simple namespace thread pool
 namespace ThreadPool {
 
